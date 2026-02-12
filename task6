@@ -1,0 +1,8 @@
+import statistics
+
+scores = [72, 81, 90, 66, 84]
+
+print("Scores:", scores)
+print("Average:", statistics.mean(scores))
+print("Median:", statistics.median(scores))
+print("Std Dev:", statistics.stdev(scores))

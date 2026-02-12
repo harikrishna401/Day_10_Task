@@ -1,0 +1,10 @@
+import sys
+
+print("File:", sys.argv[0])
+print("Arguments:", sys.argv[1:])
+print("Version:", sys.version)
+
+user = input("Enter your name: ")
+print("Hi", user)
+
+sys.stdout.write("Execution completed\n")

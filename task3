@@ -1,0 +1,10 @@
+import shutil
+
+shutil.copy("sample.txt", "duplicate_sample.txt")
+
+t, u, f = shutil.disk_usage("/")
+
+print("Copied")
+print("Total:", t // (1024**3), "GB")
+print("Used:", u // (1024**3), "GB")
+print("Free:", f // (1024**3), "GB")

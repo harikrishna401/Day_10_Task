@@ -1,0 +1,10 @@
+import random
+
+roll = random.randint(1, 6)
+print("Result:", roll)
+
+deck = ["Ace", "King", "Queen", "Jack"]
+random.shuffle(deck)
+
+print("Cards:", deck)
+print("Selected:", random.choice(deck))

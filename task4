@@ -1,0 +1,8 @@
+import math
+
+value = float(input("Enter value: "))
+
+print("Root =", math.sqrt(value))
+print("Factorial =", math.factorial(int(value)))
+print("Floor =", math.floor(value))
+print("Ceil =", math.ceil(value))

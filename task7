@@ -1,0 +1,15 @@
+import json
+
+loc = input("Location: ")
+clg = input("College: ")
+
+record = {"Place": loc, "Institute": clg}
+
+with open("details.json", "w") as f:
+    json.dump(record, f)
+
+with open("details.json", "r") as f:
+    data = json.load(f)
+
+print("Place:", data["Place"])
+print("Institute:", data["Institute"])
